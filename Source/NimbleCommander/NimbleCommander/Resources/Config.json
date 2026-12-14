@@ -6,7 +6,7 @@
         /**
         * Selected theme name. Defaults includes three: "Modern", "Classic", "Dark".
         */
-        "theme": "Modern",
+        "theme": "Kiel Light",
         
         /**
          * Show/hide toolbar
@@ -532,8 +532,8 @@
     "themes": {
         "automaticSwitching": {
             "enabled": true,
-            "light": "Light",
-            "dark": "Dark"
+            "light": "Kiel Light",
+            "dark": "Kiel Dark"
         },
         "themes_v1": [
                       {
@@ -944,6 +944,300 @@
                       "viewerTextSyntaxOperatorColor": "#00FFFF",
                       "viewerSelectionColor": "#008080",
                       "viewerBackgroundColor": "#000080"
+                      },
+                      {
+                      "themeName": "Kiel Light",
+                      "themeAppearance": "light",
+                      "filePanelsColoringRules_v1": [
+                                                     {
+                                                     "name": "selected",
+                                                     "regular": "#FF0000",
+                                                     "focused": "#FF0000",
+                                                     "filter": {
+                                                     "selected": true
+                                                     }
+                                                     },
+                                                     {
+                                                     "name": "sync-conflict",
+                                                     "regular": "#D9480F",
+                                                     "focused": "#FFE8CC",
+                                                     "filter": {
+                                                     "mask": "*.sync-conflict-*"
+                                                     }
+                                                     },
+                                                     {
+                                                     "name": "office-lock",
+                                                     "regular": "#999999",
+                                                     "focused": "#DDDDDD",
+                                                     "filter": {
+                                                     "mask": "~$*"
+                                                     }
+                                                     },
+                                                     {
+                                                     "name": "hidden",
+                                                     "regular": "#666666",
+                                                     "focused": "#999999",
+                                                     "filter": {
+                                                     "hidden": true
+                                                     }
+                                                     },
+                                                     {
+                                                     "name": "other",
+                                                     "regular": "#000000",
+                                                     "focused": "#FFFFFF"
+                                                     }
+                                                     ],
+                      "filePanelsGeneralDropBorderColor": "@blueColor",
+                      "filePanelsGeneralOverlayColor": "@whiteColor",
+                      "filePanelsGeneralSplitterColor": "#BABABA",
+                      "filePanelsGeneralTopSeparatorColor": "#6060606B",
+                      
+                      /* File Panels -> tabs settings */
+                      "filePanelsTabsFont": "@systemFont, 12",
+                      "filePanelsTabsTextColor": "@controlTextColor",
+                      "filePanelsTabsSelectedKeyWndActiveBackgroundColor": "#FFFFFF",
+                      "filePanelsTabsSelectedKeyWndInactiveBackgroundColor": "@clearColor",
+                      "filePanelsTabsSelectedNotKeyWndBackgroundColor": "@clearColor",
+                      "filePanelsTabsRegularKeyWndHoverBackgroundColor": "#A5A5A5",
+                      "filePanelsTabsRegularKeyWndRegularBackgroundColor": "#B9B9B9",
+                      "filePanelsTabsRegularNotKeyWndBackgroundColor": "@clearColor",
+                      "filePanelsTabsSeparatorColor": "#8080806B",
+                      "filePanelsTabsPictogramColor": "#303030",
+                      
+                      /* File Panels -> header settings */
+                      "filePanelsHeaderFont": "@labelFont, 13",
+                      "filePanelsHeaderTextColor": "@labelColor",
+                      "filePanelsHeaderActiveTextColor": "@labelColor",
+                      "filePanelsHeaderActiveBackgroundColor": "@controlAlternatingRowBackgroundColors0",
+                      "filePanelsHeaderInactiveBackgroundColor": "@clearColor",
+                      "filePanelsHeaderSeparatorColor": "#8080806B",
+                      
+                      /* File Panels -> footer settings */
+                      "filePanelsFooterFont": "@labelFont, 13",
+                      "filePanelsFooterTextColor" : "@labelColor",
+                      "filePanelsFooterActiveTextColor" : "@labelColor",
+                      "filePanelsFooterSeparatorsColor": "#8080806B",
+                      "filePanelsFooterActiveBackgroundColor": "@controlAlternatingRowBackgroundColors0",
+                      "filePanelsFooterInactiveBackgroundColor": "#E8E8E8",
+                      
+                      /* File Panels -> List settings */
+                      "filePanelsListFont": "@systemFont, 13",
+                      "filePanelsListSecondaryColumnsOpacity": "100",
+                      "filePanelsListRowVerticalPadding": "4",
+                      "filePanelsListGridColor": "@clearColor",
+                      "filePanelsListHeaderFont": "@systemFont, 12",
+                      "filePanelsListHeaderBackgroundColor": "@controlBackgroundColor",
+                      "filePanelsListHeaderTextColor": "@headerTextColor",
+                      "filePanelsListHeaderSeparatorColor": "#8080806B",
+                      "filePanelsListFocusedActiveRowBackgroundColor": "@blueColor",
+                      "filePanelsListFocusedInactiveRowBackgroundColor": "@lightGrayColor",
+                      "filePanelsListSelectedItemBackgroundColor": "#80C3FF58",                      
+                      "filePanelsListRegularEvenRowBackgroundColor": "@controlAlternatingRowBackgroundColors0",
+                      "filePanelsListRegularOddRowBackgroundColor" : "@controlAlternatingRowBackgroundColors1",
+                      
+                      /* File Panels -> Brief settings */
+                      "filePanelsBriefFont": "@systemFont, 13",
+                      "filePanelsBriefRowVerticalPadding": "4",
+                      "filePanelsBriefGridColor": "#E6E6E6",
+                      "filePanelsBriefRegularEvenRowBackgroundColor": "@controlAlternatingRowBackgroundColors0",
+                      "filePanelsBriefRegularOddRowBackgroundColor": "@controlAlternatingRowBackgroundColors1",
+                      "filePanelsBriefFocusedActiveItemBackgroundColor": "@blueColor",
+                      "filePanelsBriefFocusedInactiveItemBackgroundColor": "@lightGrayColor",
+                      "filePanelsBriefSelectedItemBackgroundColor": "#80C3FF58",
+
+                      /* File Panels -> Gallery settings */
+                      "filePanelsGalleryFont": "@systemFont, 10",
+                      "filePanelsGalleryBackgroundColor": "@textBackgroundColor",
+                      "filePanelsGalleryFocusedActiveItemBackgroundColor": "@blueColor",
+                      "filePanelsGalleryFocusedInactiveItemBackgroundColor": "@lightGrayColor",
+                      "filePanelsGallerySelectedItemBackgroundColor": "#D3EAFF",
+                      
+                      /* Terminal Emulator */
+                      "terminalFont": "Menlo-Regular, 13",
+                      "terminalOverlayColor": "@whiteColor",
+                      "terminalForegroundColor": "#FFFFFF",
+                      "terminalBoldForegroundColor": "#FFFFFF",
+                      "terminalBackgroundColor": "#000000",
+                      "terminalSelectionColor": "#E5E5E5",
+                      "terminalCursorColor": "#666666",
+                      "terminalAnsiColor0": "#000000", // black
+                      "terminalAnsiColor1": "#990000", // red
+                      "terminalAnsiColor2": "#00A600", // green
+                      "terminalAnsiColor3": "#999900", // yellow
+                      "terminalAnsiColor4": "#0000B2", // blue
+                      "terminalAnsiColor5": "#B200B2", // magenta
+                      "terminalAnsiColor6": "#00A6B2", // cyan
+                      "terminalAnsiColor7": "#BFC2BF", // white
+                      "terminalAnsiColor8": "#666666", // bright black
+                      "terminalAnsiColor9": "#E50000", // bright red
+                      "terminalAnsiColorA": "#00D900", // bright green
+                      "terminalAnsiColorB": "#E5E500", // bright yellow
+                      "terminalAnsiColorC": "#0000FF", // bright blue
+                      "terminalAnsiColorD": "#E500E5", // bright magenta
+                      "terminalAnsiColorE": "#00E5E5", // bright cyan
+                      "terminalAnsiColorF": "#E5E6E5", // bright white
+                      
+                      /* Viewer */
+                      "viewerFont": "Menlo-Regular, 13",
+                      "viewerOverlayColor": "@whiteColor",
+                      "viewerTextColor": "#000000",
+                      "viewerTextSyntaxCommentColor": "#267507",
+                      "viewerTextSyntaxPreprocessorColor": "#643820",
+                      "viewerTextSyntaxKeywordColor": "#9B2393",
+                      "viewerTextSyntaxOperatorColor": "#121249",
+                      "viewerTextSyntaxIdentifierColor": "#000000",
+                      "viewerTextSyntaxNumberColor": "#1C00CF",
+                      "viewerTextSyntaxStringColor": "#C41A16",
+                      "viewerSelectionColor": "#B4D6FC",
+                      "viewerBackgroundColor": "#FFFFFF"
+                      },
+                      {
+                      "themeName": "Kiel Dark",
+                      "themeAppearance": "dark",
+                      
+                      "filePanelsColoringRules_v1": [
+                                                     {
+                                                     "name": "selected",
+                                                     "regular": "#FF0000",
+                                                     "focused": "#FF0000",
+                                                     "filter": {
+                                                     "selected": true
+                                                     }
+                                                     },
+                                                     {
+                                                     "name": "sync-conflict",
+                                                     "regular": "#FF922B",
+                                                     "focused": "#FFFFFF",
+                                                     "filter": {
+                                                     "mask": "*.sync-conflict-*"
+                                                     }
+                                                     },
+                                                     {
+                                                     "name": "office-lock",
+                                                     "regular": "#5C5C5C",
+                                                     "focused": "#999999",
+                                                     "filter": {
+                                                     "mask": "~$*"
+                                                     }
+                                                     },
+                                                     {
+                                                     "name": "hidden",
+                                                     "regular": "#666666",
+                                                     "focused": "#999999",
+                                                     "filter": {
+                                                     "hidden": true
+                                                     }
+                                                     },
+                                                     {
+                                                     "name": "other",
+                                                     "regular": "#929292",
+                                                     "focused": "#FFFFFF"
+                                                     }
+                                                     ],
+                      "filePanelsGeneralDropBorderColor": "@grayColor",
+                      "filePanelsGeneralOverlayColor": "@blackColor",
+                      "filePanelsGeneralSplitterColor": "#282828",
+                      "filePanelsGeneralTopSeparatorColor": "#6060606B",
+                      
+                      /* File Panels -> tabs settings */
+                      "filePanelsTabsFont": "@systemFont, 12",
+                      "filePanelsTabsTextColor": "@controlTextColor",
+                      "filePanelsTabsSelectedKeyWndActiveBackgroundColor": "#323232",
+                      "filePanelsTabsSelectedKeyWndInactiveBackgroundColor": "#181818",
+                      "filePanelsTabsSelectedNotKeyWndBackgroundColor": "#101010",
+                      "filePanelsTabsRegularKeyWndHoverBackgroundColor": "#3A3A3A",
+                      "filePanelsTabsRegularKeyWndRegularBackgroundColor": "#000000",
+                      "filePanelsTabsRegularNotKeyWndBackgroundColor": "#000000",
+                      "filePanelsTabsSeparatorColor": "#8080806B",
+                      "filePanelsTabsPictogramColor": "@controlTextColor",
+                      
+                      /* File Panels -> header settings */
+                      "filePanelsHeaderFont": "@labelFont, 13",
+                      "filePanelsHeaderTextColor": "#777777",
+                      "filePanelsHeaderActiveTextColor": "@labelColor",
+                      "filePanelsHeaderActiveBackgroundColor": "@controlAlternatingRowBackgroundColors0",
+                      "filePanelsHeaderInactiveBackgroundColor": "@controlAlternatingRowBackgroundColors0",
+                      "filePanelsHeaderSeparatorColor": "#8080806B",
+                      
+                      /* File Panels -> footer settings */
+                      "filePanelsFooterFont": "@labelFont, 13",
+                      "filePanelsFooterTextColor" : "#777777",
+                      "filePanelsFooterActiveTextColor" : "@labelColor",
+                      "filePanelsFooterSeparatorsColor": "#282828",
+                      "filePanelsFooterActiveBackgroundColor": "@controlAlternatingRowBackgroundColors0",
+                      "filePanelsFooterInactiveBackgroundColor": "@controlAlternatingRowBackgroundColors0",
+                      
+                      /* File Panels -> List settings */
+                      "filePanelsListFont": "@systemFont, 13",
+                      "filePanelsListSecondaryColumnsOpacity": "100",
+                      "filePanelsListRowVerticalPadding": "4",
+                      "filePanelsListGridColor": "@clearColor",
+                      "filePanelsListHeaderFont": "@systemFont, 12",
+                      "filePanelsListHeaderBackgroundColor": "@controlBackgroundColor",
+                      "filePanelsListHeaderTextColor": "#777777",
+                      "filePanelsListHeaderSeparatorColor": "#8080806B",
+                      "filePanelsListFocusedActiveRowBackgroundColor": "@blueColor",
+                      "filePanelsListFocusedInactiveRowBackgroundColor": "#4B4B4B",
+                      "filePanelsListSelectedItemBackgroundColor": "#55555558",
+                      "filePanelsListRegularEvenRowBackgroundColor": "#000000",
+                      "filePanelsListRegularOddRowBackgroundColor" : "#0A0A0A",
+  
+                      
+                      /* File Panels -> Brief settings */
+                      "filePanelsBriefFont": "@systemFont, 13",
+                      "filePanelsBriefRowVerticalPadding": "4",
+                      "filePanelsBriefGridColor": "#141414",
+                      "filePanelsBriefRegularEvenRowBackgroundColor": "#000000",
+                      "filePanelsBriefRegularOddRowBackgroundColor": "#0A0A0A",
+                      "filePanelsBriefFocusedActiveItemBackgroundColor": "@blueColor",
+                      "filePanelsBriefFocusedInactiveItemBackgroundColor": "#4B4B4B",
+                      "filePanelsBriefSelectedItemBackgroundColor": "#55555558",
+                      
+                      /* File Panels -> Gallery settings */
+                      "filePanelsGalleryFont": "@systemFont, 10",
+                      "filePanelsGalleryBackgroundColor": "@textBackgroundColor",
+                      "filePanelsGalleryFocusedActiveItemBackgroundColor": "@blueColor",
+                      "filePanelsGalleryFocusedInactiveItemBackgroundColor": "#4B4B4B",
+                      "filePanelsGallerySelectedItemBackgroundColor": "#242424",
+                      
+                      /* Terminal Emulator */
+                      "terminalFont": "Menlo-Regular, 13",
+                      "terminalOverlayColor": "@blackColor",
+                      "terminalForegroundColor": "#FFFFFF",
+                      "terminalBoldForegroundColor": "#FFFFFF",
+                      "terminalBackgroundColor": "#000000",
+                      "terminalSelectionColor": "#E5E5E5",
+                      "terminalCursorColor": "#666666",
+                      "terminalAnsiColor0": "#000000", // black
+                      "terminalAnsiColor1": "#990000", // red
+                      "terminalAnsiColor2": "#00A600", // green
+                      "terminalAnsiColor3": "#999900", // yellow
+                      "terminalAnsiColor4": "#0000B2", // blue
+                      "terminalAnsiColor5": "#B200B2", // magenta
+                      "terminalAnsiColor6": "#00A6B2", // cyan
+                      "terminalAnsiColor7": "#BFC2BF", // white
+                      "terminalAnsiColor8": "#666666", // bright black
+                      "terminalAnsiColor9": "#E50000", // bright red
+                      "terminalAnsiColorA": "#00D900", // bright green
+                      "terminalAnsiColorB": "#E5E500", // bright yellow
+                      "terminalAnsiColorC": "#0000FF", // bright blue
+                      "terminalAnsiColorD": "#E500E5", // bright magenta
+                      "terminalAnsiColorE": "#00E5E5", // bright cyan
+                      "terminalAnsiColorF": "#E5E6E5", // bright white
+                      
+                      /* Viewer */
+                      "viewerFont": "Menlo-Regular, 13",
+                      "viewerOverlayColor": "@blackColor",
+                      "viewerTextColor": "#DCDCDC",
+                      "viewerTextSyntaxKeywordColor": "#FC5FA3",
+                      "viewerTextSyntaxOperatorColor": "#DCE7FF",
+                      "viewerTextSyntaxIdentifierColor": "#DCDCDC",
+                      "viewerTextSyntaxNumberColor": "#D0BF69",
+                      "viewerTextSyntaxStringColor": "#FC695D",
+                      "viewerTextSyntaxCommentColor": "#73A74E",
+                      "viewerTextSyntaxPreprocessorColor": "#FD8F3F",
+                      "viewerSelectionColor": "#245DFA",
+                      "viewerBackgroundColor": "#141414"
                       }
         ]
     }

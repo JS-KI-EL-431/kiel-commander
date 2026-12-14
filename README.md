@@ -1,3 +1,9 @@
+# Kiel Commander
+
+A personal fork of [Nimble Commander](https://github.com/mikekazakov/nimble-commander) with a sidebar, a roomier layout and file-workflow features. Modified by Jörg Sosna, see [KIEL.md](KIEL.md). Licensed under GPL-3.0 like the original.
+
+---
+
 [![Build and Test](https://github.com/mikekazakov/nimble-commander/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/mikekazakov/nimble-commander/actions/workflows/build.yml)
 [![Nightly Build](https://github.com/mikekazakov/nimble-commander/actions/workflows/nightly.yml/badge.svg?branch=main)](https://github.com/mikekazakov/nimble-commander/actions/workflows/nightly.yml)
 

@@ -578,73 +578,73 @@
       }
     },
     "56.title" : {
-      "comment" : "Class = \"NSMenuItem\"; title = \"Nimble Commander\"; ObjectID = \"56\";",
+      "comment" : "Class = \"NSMenuItem\"; title = \"Kiel Commander\"; ObjectID = \"56\";",
       "extractionState" : "extracted_with_value",
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "Nimble Commander"
+            "value" : "Kiel Commander"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nimble Commander"
+            "value" : "Kiel Commander"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nimble Commander"
+            "value" : "Kiel Commander"
           }
         }
       }
     },
     "57.title" : {
-      "comment" : "Class = \"NSMenu\"; title = \"Nimble Commander\"; ObjectID = \"57\";",
+      "comment" : "Class = \"NSMenu\"; title = \"Kiel Commander\"; ObjectID = \"57\";",
       "extractionState" : "extracted_with_value",
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "Nimble Commander"
+            "value" : "Kiel Commander"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nimble Commander"
+            "value" : "Kiel Commander"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nimble Commander"
+            "value" : "Kiel Commander"
           }
         }
       }
     },
     "58.title" : {
-      "comment" : "Class = \"NSMenuItem\"; title = \"About Nimble Commander\"; ObjectID = \"58\";",
+      "comment" : "Class = \"NSMenuItem\"; title = \"About Kiel Commander\"; ObjectID = \"58\";",
       "extractionState" : "extracted_with_value",
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "About Nimble Commander"
+            "value" : "About Kiel Commander"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "О Nimble Commander"
+            "value" : "О Kiel Commander"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "关于 Nimble Commander"
+            "value" : "关于 Kiel Commander"
           }
         }
       }
@@ -842,49 +842,49 @@
       }
     },
     "134.title" : {
-      "comment" : "Class = \"NSMenuItem\"; title = \"Hide Nimble Commander\"; ObjectID = \"134\";",
+      "comment" : "Class = \"NSMenuItem\"; title = \"Hide Kiel Commander\"; ObjectID = \"134\";",
       "extractionState" : "extracted_with_value",
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "Hide Nimble Commander"
+            "value" : "Hide Kiel Commander"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Скрыть Nimble Commander"
+            "value" : "Скрыть Kiel Commander"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "隐藏 Nimble Commander"
+            "value" : "隐藏 Kiel Commander"
           }
         }
       }
     },
     "136.title" : {
-      "comment" : "Class = \"NSMenuItem\"; title = \"Quit Nimble Commander\"; ObjectID = \"136\";",
+      "comment" : "Class = \"NSMenuItem\"; title = \"Quit Kiel Commander\"; ObjectID = \"136\";",
       "extractionState" : "extracted_with_value",
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "Quit Nimble Commander"
+            "value" : "Quit Kiel Commander"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Завершить Nimble Commander"
+            "value" : "Завершить Kiel Commander"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "退出 Nimble Commander"
+            "value" : "退出 Kiel Commander"
           }
         }
       }
@@ -2858,25 +2858,25 @@
       }
     },
     "iBP-LD-aNS.title" : {
-      "comment" : "Class = \"NSMenuItem\"; title = \"Nimble Commander Help\"; ObjectID = \"iBP-LD-aNS\";",
+      "comment" : "Class = \"NSMenuItem\"; title = \"Kiel Commander Help\"; ObjectID = \"iBP-LD-aNS\";",
       "extractionState" : "extracted_with_value",
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "Nimble Commander Help"
+            "value" : "Kiel Commander Help"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Справка Nimble Commander"
+            "value" : "Справка Kiel Commander"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nimble Commander 帮助"
+            "value" : "Kiel Commander 帮助"
           }
         }
       }

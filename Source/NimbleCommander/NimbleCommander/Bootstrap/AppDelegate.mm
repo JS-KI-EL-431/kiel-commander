@@ -1,4 +1,5 @@
 // Copyright (C) 2013-2025 Michael Kazakov. Subject to GNU General Public License version 3.
+// Modified for Kiel Commander by Jörg Sosna, 2026-12-14 (see KIEL.md).
 #include "AppDelegate.h"
 #include "AppDelegateCPP.h"
 #include "AppDelegate+Migration.h"
@@ -396,13 +397,15 @@ static NCAppDelegate *g_Me = nil;
 
     // Non-MAS version extended logic below:
     if( !nc::base::AmISandboxed() ) {
+#ifndef __KIEL_COMMANDER__ // Kiel Commander: no auto-updates from the Nimble Commander feed
         // setup Sparkle updater stuff
         NSMenuItem *item = [[NSMenuItem alloc] init];
         item.title = NSLocalizedString(@"Check for Updates...",
-                                       "Menu item title for check if any Nimble Commander updates are available");
+                                       "Menu item title for check if any Kiel Commander updates are available");
         item.target = NCBootstrapSharedSUUpdaterInstance();
         item.action = NCBootstrapSUUpdaterAction();
         [[NSApp.mainMenu itemAtIndex:0].submenu insertItem:item atIndex:1];
+#endif
 
         if( GlobalConfig().GetBool(g_ConfigForceFn) )
             nc::utility::FunctionalKeysPass::Instance().Enable(); // accessibility - remapping functional keys FnXX

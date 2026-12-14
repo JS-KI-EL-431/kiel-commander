@@ -1,4 +1,5 @@
 // Copyright (C) 2013-2025 Michael Kazakov. Subject to GNU General Public License version 3.
+// Modified for Kiel Commander by Jörg Sosna, 2026-12-14 (see KIEL.md).
 #include "PreferencesWindowGeneralTab.h"
 #include "../Core/SandboxManager.h"
 #include "../Bootstrap/AppDelegate.h"
@@ -55,9 +56,9 @@ using namespace std::literals;
                                    @"Preferences",
                                    "Message text asking if user really wants to reset current file system access");
     alert.informativeText = NSLocalizedStringFromTable(
-        @"This will cause Nimble Commander to ask you for access when necessary.",
+        @"This will cause Kiel Commander to ask you for access when necessary.",
         @"Preferences",
-        "Informative text saying that Nimble Commander will ask for filesystem access when need "
+        "Informative text saying that Kiel Commander will ask for filesystem access when need "
         "it");
     [alert addButtonWithTitle:NSLocalizedString(@"OK", "")];
     [alert addButtonWithTitle:NSLocalizedString(@"Cancel", "")];

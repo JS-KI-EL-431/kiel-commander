@@ -8,13 +8,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "Nimble Commander"
+            "value" : "Kiel Commander"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nimble Commander"
+            "value" : "Kiel Commander"
           }
         }
       }
@@ -26,13 +26,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "An application in Nimble Commander wants to use AppleScript."
+            "value" : "An application in Kiel Commander wants to use AppleScript."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nimble Commander 中的某个应用程序想要使用 AppleScript。"
+            "value" : "Kiel Commander 中的某个应用程序想要使用 AppleScript。"
           }
         }
       }
@@ -44,13 +44,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "The access is needed in order to allow you to browse and manage the items in this folder with Nimble Commander. This application will not use any of your personal data without your actions."
+            "value" : "The access is needed in order to allow you to browse and manage the items in this folder with Kiel Commander. This application will not use any of your personal data without your actions."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "需要此访问权限，才能允许你使用 Nimble Commander 浏览和管理此文件夹中的项目。未经你的操作，本应用程序不会使用你的任何个人数据。"
+            "value" : "需要此访问权限，才能允许你使用 Kiel Commander 浏览和管理此文件夹中的项目。未经你的操作，本应用程序不会使用你的任何个人数据。"
           }
         }
       }
@@ -62,13 +62,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "The access is needed in order to allow you to browse and manage the items in this folder with Nimble Commander. This application will not use any of your personal data without your actions."
+            "value" : "The access is needed in order to allow you to browse and manage the items in this folder with Kiel Commander. This application will not use any of your personal data without your actions."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "需要此访问权限，才能允许你使用 Nimble Commander 浏览和管理此文件夹中的项目。未经你的操作，本应用程序不会使用你的任何个人数据。"
+            "value" : "需要此访问权限，才能允许你使用 Kiel Commander 浏览和管理此文件夹中的项目。未经你的操作，本应用程序不会使用你的任何个人数据。"
           }
         }
       }
@@ -80,13 +80,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "The access is needed in order to allow you to browse and manage the items in this folder with Nimble Commander. This application will not use any of your personal data without your actions."
+            "value" : "The access is needed in order to allow you to browse and manage the items in this folder with Kiel Commander. This application will not use any of your personal data without your actions."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "需要此访问权限，才能允许你使用 Nimble Commander 浏览和管理此文件夹中的项目。未经你的操作，本应用程序不会使用你的任何个人数据。"
+            "value" : "需要此访问权限，才能允许你使用 Kiel Commander 浏览和管理此文件夹中的项目。未经你的操作，本应用程序不会使用你的任何个人数据。"
           }
         }
       }
@@ -98,7 +98,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "Copyright © 2013-2026 Michael Kazakov.\nAll rights reserved."
+            "value" : "Kiel Commander is a modified version of Nimble Commander (GPL-3.0).\nNimble Commander © 2013-2026 Michael Kazakov. Modifications © 2026 Jörg Sosna."
           }
         },
         "zh-Hans" : {

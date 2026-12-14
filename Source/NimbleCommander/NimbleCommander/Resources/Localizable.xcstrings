@@ -358,19 +358,19 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Thank you for using a registered copy of Nimble Commander! Please restart it for the changes to take effect."
+            "value" : "Thank you for using a registered copy of Kiel Commander! Please restart it for the changes to take effect."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Спасибо за использование зарегистрированной копии Nimble Commander!"
+            "value" : "Спасибо за использование зарегистрированной копии Kiel Commander!"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "感谢你使用 Nimble Commander 的已注册副本！请重新启动以使更改生效。"
+            "value" : "感谢你使用 Kiel Commander 的已注册副本！请重新启动以使更改生效。"
           }
         }
       }
@@ -404,19 +404,19 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "This is a trial version of Nimble Commander.\nTo continue using this software after the 30-day trial period, you have to either buy a license or install the paid version from Mac App Store.\nThis window appears only in the trial version."
+            "value" : "This is a trial version of Kiel Commander.\nTo continue using this software after the 30-day trial period, you have to either buy a license or install the paid version from Mac App Store.\nThis window appears only in the trial version."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Это пробная версия Nimble Commander.\nЧтобы продолжить использование этого продукта после окончания пробного периода в 30 дней, Вам нужно купить лицензию или установить платную версию из Mac App Store.\nЭто окно появляется только в пробной версии."
+            "value" : "Это пробная версия Kiel Commander.\nЧтобы продолжить использование этого продукта после окончания пробного периода в 30 дней, Вам нужно купить лицензию или установить платную версию из Mac App Store.\nЭто окно появляется только в пробной версии."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "这是 Nimble Commander 的试用版。\n30 天试用期结束后若需继续使用本软件，你必须购买许可证或从 Mac App Store 安装付费版本。\n此窗口仅在试用版中显示。"
+            "value" : "这是 Kiel Commander 的试用版。\n30 天试用期结束后若需继续使用本软件，你必须购买许可证或从 Mac App Store 安装付费版本。\n此窗口仅在试用版中显示。"
           }
         }
       }
@@ -693,7 +693,7 @@
       }
     },
     "Check for Updates..." : {
-      "comment" : "Menu item title for check if any Nimble Commander updates are available",
+      "comment" : "Menu item title for check if any Kiel Commander updates are available",
       "localizations" : {
         "ru" : {
           "stringUnit" : {
@@ -2165,22 +2165,22 @@
         }
       }
     },
-    "Nimble Commander will copy them to a temporary location before they can be opened." : {
+    "Kiel Commander will copy them to a temporary location before they can be opened." : {
       "localizations" : {
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nimble Commander 会先将它们拷贝到临时位置，然后才能打开。"
+            "value" : "Kiel Commander 会先将它们拷贝到临时位置，然后才能打开。"
           }
         }
       }
     },
-    "Nimble Commander will create a copy in a temporary location before it can be opened." : {
+    "Kiel Commander will create a copy in a temporary location before it can be opened." : {
       "localizations" : {
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nimble Commander 会先在临时位置创建副本，然后才能打开。"
+            "value" : "Kiel Commander 会先在临时位置创建副本，然后才能打开。"
           }
         }
       }

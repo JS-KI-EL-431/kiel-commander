@@ -1173,7 +1173,7 @@
 		CFA3B2A42DECB01F006001F9 /* PanelGalleryCollectionViewItemCarrier.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; name = PanelGalleryCollectionViewItemCarrier.mm; path = NimbleCommander/States/FilePanels/Gallery/PanelGalleryCollectionViewItemCarrier.mm; sourceTree = "<group>"; };
 		CFA3D7C519625F71006A30A1 /* GTMHotKeyTextField.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = GTMHotKeyTextField.h; path = ../../3rd_Party/GTMHotKeyTextField/GTMHotKeyTextField.h; sourceTree = SOURCE_ROOT; };
 		CFA3D7C619625F71006A30A1 /* GTMHotKeyTextField.mm */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.objcpp; name = GTMHotKeyTextField.mm; path = ../../3rd_Party/GTMHotKeyTextField/GTMHotKeyTextField.mm; sourceTree = SOURCE_ROOT; };
-		CFA53A6D1D433E2A00C562A7 /* NimbleCommander-Unsigned.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "NimbleCommander-Unsigned.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		CFA53A6D1D433E2A00C562A7 /* Kiel Commander.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Kiel Commander.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		CFA6C85A2015944D00CD7681 /* PanelControllerPersistency.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = PanelControllerPersistency.h; path = NimbleCommander/States/FilePanels/PanelControllerPersistency.h; sourceTree = SOURCE_ROOT; };
 		CFA6C85B2015944D00CD7681 /* PanelControllerPersistency.mm */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.objcpp; name = PanelControllerPersistency.mm; path = NimbleCommander/States/FilePanels/PanelControllerPersistency.mm; sourceTree = SOURCE_ROOT; };
 		CFA7DFF61EB6FD82001FE66C /* OpenNetworkConnection.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = OpenNetworkConnection.h; path = NimbleCommander/States/FilePanels/Actions/OpenNetworkConnection.h; sourceTree = SOURCE_ROOT; };
@@ -2101,7 +2101,7 @@
 			children = (
 				CFC5121116C4BD3D00D247EE /* Nimble Commander.app */,
 				CF6D997D196675290077B146 /* Nimble Commander.app */,
-				CFA53A6D1D433E2A00C562A7 /* NimbleCommander-Unsigned.app */,
+				CFA53A6D1D433E2A00C562A7 /* Kiel Commander.app */,
 				CF5DE07E2583E73300604DEE /* libNimbleCommanderCommon.a */,
 				CF5DE0B2258414CA00604DEE /* NimbleCommanderUT */,
 			);
@@ -2402,7 +2402,7 @@
 			);
 			name = "NimbleCommander-Unsigned";
 			productName = Directories;
-			productReference = CFA53A6D1D433E2A00C562A7 /* NimbleCommander-Unsigned.app */;
+			productReference = CFA53A6D1D433E2A00C562A7 /* Kiel Commander.app */;
 			productType = "com.apple.product-type.application";
 		};
 		CFC5121016C4BD3D00D247EE /* NimbleCommander-NonMAS */ = {
@@ -3763,10 +3763,11 @@
 				GCC_PREPROCESSOR_DEFINITIONS = (
 					"$(inherited)",
 					"__NC_VERSION_NONMAS__=1",
+					"__KIEL_COMMANDER__=1",
 				);
-				INFOPLIST_FILE = "NimbleCommander/Resources/NimbleCommander-NonMAS-Info.plist";
-				PRODUCT_BUNDLE_IDENTIFIER = info.filesmanager.Files;
-				PRODUCT_NAME = "$(TARGET_NAME)";
+				INFOPLIST_FILE = "NimbleCommander/Resources/KielCommander-Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = cc.qxoo.KielCommander;
+				PRODUCT_NAME = "Kiel Commander";
 			};
 			name = Debug;
 		};
@@ -3778,10 +3779,11 @@
 				GCC_PREPROCESSOR_DEFINITIONS = (
 					"$(inherited)",
 					"__NC_VERSION_NONMAS__=1",
+					"__KIEL_COMMANDER__=1",
 				);
-				INFOPLIST_FILE = "NimbleCommander/Resources/NimbleCommander-NonMAS-Info.plist";
-				PRODUCT_BUNDLE_IDENTIFIER = info.filesmanager.Files;
-				PRODUCT_NAME = "$(TARGET_NAME)";
+				INFOPLIST_FILE = "NimbleCommander/Resources/KielCommander-Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = cc.qxoo.KielCommander;
+				PRODUCT_NAME = "Kiel Commander";
 			};
 			name = Release;
 		};

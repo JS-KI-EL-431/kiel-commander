@@ -1388,20 +1388,20 @@
         }
       }
     },
-    "This will cause Nimble Commander to ask you for access when necessary." : {
-      "comment" : "Informative text saying that Nimble Commander will ask for filesystem access when need it",
+    "This will cause Kiel Commander to ask you for access when necessary." : {
+      "comment" : "Informative text saying that Kiel Commander will ask for filesystem access when need it",
       "extractionState" : "manual",
       "localizations" : {
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nimble Commander будет спрашивать вас о предоставлении доступа при необходимости."
+            "value" : "Kiel Commander будет спрашивать вас о предоставлении доступа при необходимости."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "这会使 Nimble Commander 在需要时向你请求访问权限。"
+            "value" : "这会使 Kiel Commander 在需要时向你请求访问权限。"
           }
         }
       }
